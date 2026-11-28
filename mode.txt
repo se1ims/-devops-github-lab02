@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 mode=secure
+=======
+mode=fast
+>>>>>>> origin/sync/demo
